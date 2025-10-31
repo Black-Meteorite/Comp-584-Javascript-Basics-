@@ -1,0 +1,10 @@
+/* 
+Write a `for` loop that iterates from 0 to 9. Use the **`break`** keyword to terminate the loop early if the iteration number reaches 7.
+*/
+let i;
+for (i = 0; i < 10; i++) {
+    console.log(i);
+  if (i == 7) {
+    break;
+  }
+}

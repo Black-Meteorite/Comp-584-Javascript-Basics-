@@ -1,0 +1,2 @@
+//this variable holds the current score of the player
+let currentScore = 95;

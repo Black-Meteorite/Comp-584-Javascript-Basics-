@@ -1,0 +1,8 @@
+function Animal(species, sound) {
+    this.species = species;
+    this.sound = sound;
+}
+
+let dog = new Animal("Dog", "Bark");
+console.log(dog.species); 
+console.log(dog.sound);  

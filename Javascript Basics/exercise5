@@ -1,0 +1,6 @@
+let isWeekend = false;
+let schedule;
+
+isWeekend? schedule = 'Day Off' : schedule = 'Work Day';
+
+console.log(`Today is a ${schedule}.`);

@@ -1,0 +1,13 @@
+let originalData = ["Efren", 30, "Hopeful Developer", ];
+
+let clonedData = originalData.slice();
+
+console.log(clonedData); 
+/*What type of copy does slice do. 
+it performs a shallow copy.
+
+What should you be aware of when you do this type of copy?
+If the array contains objects or other arrays, only the references to those objects are copied, 
+not the actual objects themselves. Therefore, changes made to nested objects in the cloned array
+will also affect the original array.
+*/ 

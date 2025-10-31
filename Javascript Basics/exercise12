@@ -1,0 +1,11 @@
+let fruitsList = ["apple", "banana"]
+console.log(fruitsList)
+
+fruitsList.push("Grapes")
+console.log(fruitsList)
+
+fruitsList.shift()
+console.log(fruitsList)
+
+let result = fruitsList.indexOf("banana")
+console.log("the result is:", result)  

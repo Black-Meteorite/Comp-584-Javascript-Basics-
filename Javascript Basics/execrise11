@@ -1,0 +1,6 @@
+function calculateArea(height, width) {
+    let area = height * width;
+    return area;
+}
+
+console.log(calculateArea(5, 10)); 
